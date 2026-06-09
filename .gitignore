@@ -1,0 +1,17 @@
+# Exclude raw data configurations and local processing documents from Git tracking
+Cleaned_Dataset_Task3.csv
+Cleaned_Dataset_Task1.csv
+*.csv
+*.xlsx
+*.json
+
+# Avoid pushing local workspace cache parameters
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+
+# Local system configuration items
+.DS_Store
+Thumbs.db
+*.tmp
+*.log
